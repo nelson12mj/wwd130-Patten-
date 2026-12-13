@@ -19,6 +19,7 @@
         }
 
         nav {
+            font-family: 'Courier New', Courier, monospace;
             background-color: #ACD5E7;
             display: grid;
             grid-template-columns: 1fr 1fr 1fr 1fr;
@@ -44,7 +45,7 @@
             width: 100px;
             height: 50px;
             text-align: center;
-            align-items: center;
+            place-items: center;
         }
 
         #navlink1 {
@@ -80,17 +81,56 @@
         }
 
         #quote {
+            margin-top: 2%;
             background-color: aqua;
-            margin: auto;
             width: 70%;
             height: 80px;
+            justify-self: center;
             display: flex;
-            justify-content: center;
             text-align: center;
         }
 
         #quote p {
             margin: auto;
+            text-align: center;
+            font-size: 150%;
+        }
+
+        #part1 {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            place-items: center;
+            margin: 2%;
+            gap: 2%;
+            text-align: center;
+        }
+
+        #part1 img {
+            grid-template-columns: 1/2;
+            width: 28em;
+        }
+
+        #part1 p {
+            grid-template-columns: 2/3;
+            font-size: 150%;
+        }
+
+        #part2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            place-items: center;
+            margin: 2%;
+            gap: 2%;
+            text-align: center;
+        }
+
+        #part2 p {
+            grid-template-columns: 1/2;
+            font-size: 1.5em;
+        }
+
+        #part2 img {
+            grid-template-columns: 2/3;
         }
 
         footer {
@@ -113,6 +153,16 @@
     
     <div id="quote">
         <p>"Do you really use only 10% of your brain?"</p>
+    </div>
+
+    <div id="part1">
+        <img src="images/wow_img1.jpeg" alt="">
+        <p>Popular media frequently leverages the myth that humans only use 10% of their brains as a convenient narrative device to explain dormant superpowers. Films and television shows often depict the supposedly "unused" 90% as a locked vault of limitless potential, where medically unlocking it suddenly grants characters instantaneous superhuman intelligence, perfect memory, or even telekinesis.</p>
+    </div>
+
+    <div id="part2">
+        <p>In reality, modern neurological research and brain imaging techniques—such as fMRI and PET scans—have consistently demonstrated that humans use virtually every part of their brain, with complex neural networks remaining active even during rest or sleep. Furthermore, the brain is a highly energy-demanding organ that consumes roughly 20% of the body's energy; from an evolutionary standpoint, it would be biologically impossible for the human body to sustain such massive amounts of strictly inactive tissue.</p>
+        <img src="images/meme_img2.jpeg" alt="">
     </div>
 
     <footer>
